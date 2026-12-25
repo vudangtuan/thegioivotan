@@ -1,0 +1,405 @@
+{
+  "episodeId": "ep-001-phep-vua-thua-le-lang",
+  "voice": "Hải Đăng",
+  "sampleRate": 48000,
+  "fps": 30,
+  "totalDurationSec": 545.096,
+  "audioAssets": {
+    "bgm": "audio/ep-001-phep-vua-thua-le-lang/bgm.wav",
+    "drum": "audio/ep-001-phep-vua-thua-le-lang/sfx_drum.wav",
+    "stamp": "audio/ep-001-phep-vua-thua-le-lang/sfx_stamp.wav",
+    "paper": "audio/ep-001-phep-vua-thua-le-lang/sfx_paper.wav",
+    "bell": "audio/ep-001-phep-vua-thua-le-lang/sfx_bell.wav",
+    "woodblock": "audio/ep-001-phep-vua-thua-le-lang/sfx_woodblock.wav"
+  },
+  "scenes": [
+    {
+      "id": "scene1",
+      "title": "Cánh cổng làng nơi dấu ấn triều đình khựng lại",
+      "audioFile": "audio/ep-001-phep-vua-thua-le-lang/scene1.wav",
+      "audioDurationSec": 28.942,
+      "leadInSec": 0.8,
+      "tailPadSec": 1.0,
+      "totalDurationSec": 30.742,
+      "subtitles": [
+        {
+          "text": "Vì sao suốt hàng trăm năm, ngay cả quan triều đình bước tới đầu làng cũng phải kiêng nể những bộ luật riêng của dân làng?",
+          "startSec": 0.8,
+          "endSec": 8.089
+        },
+        {
+          "text": "Người Việt từ lâu vẫn truyền tai nhau sáu chữ: \"Phép vua thua lệ làng\".",
+          "startSec": 8.389,
+          "endSec": 11.757
+        },
+        {
+          "text": "Vua nắm quyền sinh sát cả thiên hạ, có quân đội, hình luật và quan lại tới tận địa phương.",
+          "startSec": 12.057,
+          "endSec": 19.031
+        },
+        {
+          "text": "Vậy tại sao mệnh lệnh triều đình đôi khi lại phải chững lại ngay sau một lũy tre xanh?",
+          "startSec": 19.331,
+          "endSec": 23.423
+        },
+        {
+          "text": "Câu trả lời ẩn trong một cuộc giằng co quyền lực âm thầm kéo dài suốt hàng thế kỷ.",
+          "startSec": 23.723,
+          "endSec": 29.742
+        }
+      ]
+    },
+    {
+      "id": "scene2",
+      "title": "Nguồn gốc Cơ chế quản lý kép",
+      "audioFile": "audio/ep-001-phep-vua-thua-le-lang/scene2.wav",
+      "audioDurationSec": 57.417,
+      "leadInSec": 0.5,
+      "tailPadSec": 0.9,
+      "totalDurationSec": 58.817,
+      "subtitles": [
+        {
+          "text": "Để hiểu sức nặng của lệ làng, ta phải quay về gốc rễ hình thành của làng Việt.",
+          "startSec": 0.5,
+          "endSec": 5.627
+        },
+        {
+          "text": "Theo GS. Nguyễn Quang Ngọc, làng Việt đã hình thành từ khoảng 4.000 năm trước, thời văn hóa Phùng Nguyên.",
+          "startSec": 5.907,
+          "endSec": 14.079
+        },
+        {
+          "text": "Từ rất sớm, cư dân đã tự tổ chức đời sống quanh đồng ruộng, nguồn nước và phong tục xóm làng.",
+          "startSec": 14.359,
+          "endSec": 21.463
+        },
+        {
+          "text": "Suốt thời Bắc thuộc, chính quyền đô hộ nắm cấp huyện, đặt hương và xã từ đầu thế kỷ VII nhưng không phá nổi kết cấu làng Việt.",
+          "startSec": 21.744,
+          "endSec": 30.755
+        },
+        {
+          "text": "Đầu thế kỷ X, thời tự chủ họ Khúc, nhà nước lần đầu lấy làng làm đơn vị hành chính cơ sở, gọi là \"xã\".",
+          "startSec": 31.035,
+          "endSec": 40.29
+        },
+        {
+          "text": "Từ đó, trong cùng một ngôi làng tồn tại song song hai dòng quyền lực: hành chính từ trên xuống và tự quản từ dưới lên.",
+          "startSec": 40.57,
+          "endSec": 50.559
+        },
+        {
+          "text": "Các nhà nghiên cứu gọi đây là \"cơ chế quản lý kép\" — vừa nương tựa, vừa âm thầm kéo co suốt thời phong kiến.",
+          "startSec": 50.839,
+          "endSec": 57.917
+        }
+      ]
+    },
+    {
+      "id": "scene3",
+      "title": "Bên trong Nhà nước thu nhỏ: Hương ước cổ",
+      "audioFile": "audio/ep-001-phep-vua-thua-le-lang/scene3.wav",
+      "audioDurationSec": 84.972,
+      "leadInSec": 0.5,
+      "tailPadSec": 0.9,
+      "totalDurationSec": 86.372,
+      "subtitles": [
+        {
+          "text": "Nhiều người nghĩ lệ làng chỉ là quy ước truyền miệng. Thực tế hoàn toàn khác.",
+          "startSec": 0.5,
+          "endSec": 4.653
+        },
+        {
+          "text": "Từ thế kỷ XV đến năm 1945, suốt khoảng 500 năm, hàng nghìn làng xã vận hành bằng bộ luật thành văn gọi là Hương ước.",
+          "startSec": 4.933,
+          "endSec": 13.392
+        },
+        {
+          "text": "Viện Nghiên cứu Hán Nôm hiện lưu 646 quyển hương ước cổ (76,94% tập trung ở vùng đồng bằng).",
+          "startSec": 13.672,
+          "endSec": 23.31
+        },
+        {
+          "text": "Riêng kho hương ước cải lương đầu thế kỷ XX tại Viện Thông tin KHXH lên tới 4.807 bản.",
+          "startSec": 23.59,
+          "endSec": 29.434
+        },
+        {
+          "text": "Ví dụ thực tế: Hương ước làng Giáp Nhất (Hà Nam), lập lại năm 1898 trên nền bản cũ.",
+          "startSec": 29.715,
+          "endSec": 37.899
+        },
+        {
+          "text": "Văn bản dài 100 trang, quy định chi tiết 260 điều thuộc 53 mảng đời sống khác nhau.",
+          "startSec": 38.179,
+          "endSec": 43.349
+        },
+        {
+          "text": "Từ chia giáp, đắp đê, ruộng công, cưới hỏi đến 25 điều xử phạt nội bộ. Hương ước Quỳnh Đôi (Nghệ An) cũng có tới 115 điều.",
+          "startSec": 43.629,
+          "endSec": 54.447
+        },
+        {
+          "text": "Hương ước Hữu Bằng (đầu TK XX): tuần phiên bắt trộm thưởng 1 đồng, bắt cướp thưởng 10 đồng; để mất trộm phải bồi thường.",
+          "startSec": 54.728,
+          "endSec": 66.791
+        },
+        {
+          "text": "Hương ước Mộ Trạch buộc hòa giải tại làng trước — vượt cấp kiện lên quan mà xử giống làng còn bị phạt tiền sung công.",
+          "startSec": 67.071,
+          "endSec": 78.582
+        },
+        {
+          "text": "Với dân xưa, nỗi sợ bị truất ngôi thứ giữa đình đôi khi còn ám ảnh hơn cả trát đòi của quan huyện.",
+          "startSec": 78.862,
+          "endSec": 85.472
+        }
+      ]
+    },
+    {
+      "id": "scene4",
+      "title": "Bước ngoặt Lê Thánh Tông (1464–1490)",
+      "audioFile": "audio/ep-001-phep-vua-thua-le-lang/scene4.wav",
+      "audioDurationSec": 80.475,
+      "leadInSec": 0.5,
+      "tailPadSec": 0.9,
+      "totalDurationSec": 81.875,
+      "subtitles": [
+        {
+          "text": "Đứng trước những \"nhà nước thu nhỏ\" đầy sức mạnh ấy, triều đình phong kiến phản ứng ra sao?",
+          "startSec": 0.5,
+          "endSec": 4.656
+        },
+        {
+          "text": "Năm 1242, Trần Thái Tông đặt xã quan. Năm 1428, Lê Thái Tổ chia xã theo số đinh, cử 1–3 xã quan xuống cai quản.",
+          "startSec": 4.936,
+          "endSec": 19.838
+        },
+        {
+          "text": "Nhưng bước ngoặt tinh tế nhất trong lịch sử lại thuộc về vua Lê Thánh Tông.",
+          "startSec": 20.118,
+          "endSec": 23.345
+        },
+        {
+          "text": "Nếu dùng mệnh lệnh xóa sổ tập tục, làng sẽ ngầm chống đối; nhưng nếu thả nổi, triều đình sẽ mất kiểm soát nông thôn.",
+          "startSec": 23.625,
+          "endSec": 33.399
+        },
+        {
+          "text": "Năm 1464, Điều 260 Hồng Đức thiện chính thư lần đầu cho phép làng có tục riêng lập khoán ước (hương ước thành văn).",
+          "startSec": 33.68,
+          "endSec": 45.99
+        },
+        {
+          "text": "Kèm 2 điều kiện khóa chặt: do nho giả đức hạnh soạn thảo và phải trình nha môn quan trên phê chuẩn hoặc bác bỏ.",
+          "startSec": 46.27,
+          "endSec": 57.87
+        },
+        {
+          "text": "Năm 1466, nhà vua đổi xã quan thành xã trưởng do dân bầu theo số hộ (từ 1 đến 5 xã trưởng tùy quy mô).",
+          "startSec": 58.151,
+          "endSec": 68.238
+        },
+        {
+          "text": "Năm 1490, triều đình đặt lệ tách đại xã trên 600 hộ để tránh làng quá lớn khó quản lý.",
+          "startSec": 68.518,
+          "endSec": 75.001
+        },
+        {
+          "text": "Thay vì đối đầu trực diện, Lê Thánh Tông đã khéo léo đưa phép vua thấm vào ngay bên trong lệ làng.",
+          "startSec": 75.281,
+          "endSec": 80.975
+        }
+      ]
+    },
+    {
+      "id": "scene5",
+      "title": "Khủng hoảng thế kỷ XVIII và nghịch lý Minh Mạng 1828",
+      "audioFile": "audio/ep-001-phep-vua-thua-le-lang/scene5.wav",
+      "audioDurationSec": 72.4,
+      "leadInSec": 0.5,
+      "tailPadSec": 0.9,
+      "totalDurationSec": 73.8,
+      "subtitles": [
+        {
+          "text": "Nhưng thế cân bằng thời Hồng Đức không giữ được mãi.",
+          "startSec": 0.5,
+          "endSec": 2.759
+        },
+        {
+          "text": "Năm 1732 và 1735, chính quyền Lê – Trịnh bỏ phép khảo khóa xã trưởng, phó mặc cho làng tự chọn người đứng đầu.",
+          "startSec": 3.039,
+          "endSec": 16.95
+        },
+        {
+          "text": "Thực tế điều này mở đường cho cường hào lũng đoạn nông thôn, châm ngòi cho khủng hoảng cuối thế kỷ XVIII.",
+          "startSec": 17.23,
+          "endSec": 28.289
+        },
+        {
+          "text": "Đến triều Nguyễn, năm 1828, vua Minh Mạng bỏ chức xã trưởng, đổi thành chức Lý trưởng.",
+          "startSec": 28.569,
+          "endSec": 35.827
+        },
+        {
+          "text": "Mỗi xã chỉ 1 Lý trưởng (thêm 1–2 phó lý tùy số đinh), quan huyện xét duyệt, tỉnh cấp văn bằng và mộc triện.",
+          "startSec": 36.107,
+          "endSec": 48.96
+        },
+        {
+          "text": "Thế nhưng, chính cải cách này lại tạo ra một nghịch lý lịch sử đầy bất ngờ.",
+          "startSec": 49.24,
+          "endSec": 52.85
+        },
+        {
+          "text": "Dù gánh trọn trách nhiệm thuế và binh dịch, Lý trưởng lại không nằm trong hàng quan chức triều đình.",
+          "startSec": 53.13,
+          "endSec": 60.246
+        },
+        {
+          "text": "Lý trưởng bị kẹp giữa hai đầu: trên là Quan huyện ép chỉ tiêu, sau là Hội đồng kỳ mục nắm quyền quyết sách thực tế.",
+          "startSec": 60.526,
+          "endSec": 72.9
+        }
+      ]
+    },
+    {
+      "id": "scene6",
+      "title": "Cuộc đấu trí Sổ Đinh và Địa Bạ",
+      "audioFile": "audio/ep-001-phep-vua-thua-le-lang/scene6.wav",
+      "audioDurationSec": 90.44,
+      "leadInSec": 0.5,
+      "tailPadSec": 0.9,
+      "totalDurationSec": 91.84,
+      "subtitles": [
+        {
+          "text": "Chiến trường gay gắt nhất giữa phép vua và lệ làng chính là hai cuốn sổ sống còn: Sổ đinh và Địa bạ.",
+          "startSec": 0.5,
+          "endSec": 8.489
+        },
+        {
+          "text": "Vì thuế và binh dịch giao theo xã, làng có động lực khai giảm số đinh, giấu bớt ruộng để nhẹ gánh cho cộng đồng.",
+          "startSec": 8.769,
+          "endSec": 21.903
+        },
+        {
+          "text": "Triều đình đáp trả bằng hai vũ khí mạnh nhất: hình luật nghiêm khắc và tổng kiểm kê địa bạ.",
+          "startSec": 22.183,
+          "endSec": 28.225
+        },
+        {
+          "text": "Quốc triều hình luật (722 điều): Điều 347 quy định 4 năm lập lại điền bạ; các Điều 342–346, 350, 353 phạt nặng tội ẩn lậu ruộng đất.",
+          "startSec": 28.505,
+          "endSec": 46.007
+        },
+        {
+          "text": "Hoàng Việt luật lệ thời Nguyễn (398 điều) đặt hẳn Điều 74 \"Ẩn lậu đinh khẩu\" để trị tội giấu nhân khẩu.",
+          "startSec": 46.287,
+          "endSec": 53.61
+        },
+        {
+          "text": "Triều Nguyễn tổng lập Địa bạ 3 miền: Bắc (1805), Trung (1811–1818), Nam Kỳ lục tỉnh (1836).",
+          "startSec": 53.891,
+          "endSec": 70.092
+        },
+        {
+          "text": "Mỗi địa bạ lập 3 bản Giáp – Ất – Bính. Trung tâm Lưu trữ Quốc gia I hiện còn lưu 10.106 tập của gần 17.000 đơn vị.",
+          "startSec": 70.372,
+          "endSec": 84.906
+        },
+        {
+          "text": "Cuộc đấu trí giữa sổ sách Bộ Hộ và sự xoay xở của làng xã đã kéo dài suốt nhiều đời vua.",
+          "startSec": 85.186,
+          "endSec": 90.94
+        }
+      ]
+    },
+    {
+      "id": "scene7",
+      "title": "Mặt trái Lệ làng và Ranh giới tối thượng của Phép vua",
+      "audioFile": "audio/ep-001-phep-vua-thua-le-lang/scene7.wav",
+      "audioDurationSec": 77.379,
+      "leadInSec": 0.5,
+      "tailPadSec": 0.9,
+      "totalDurationSec": 78.779,
+      "subtitles": [
+        {
+          "text": "Nếu chỉ nhìn lệ làng như bức tường che chở dân quê, bức tranh vẫn còn thiếu một nửa sự thật.",
+          "startSec": 0.5,
+          "endSec": 5.451
+        },
+        {
+          "text": "Nhà dân tộc học Nguyễn Từ Chi gọi dân chủ làng xã xưa là \"dân chủ theo đẳng cấp\".",
+          "startSec": 5.731,
+          "endSec": 14.33
+        },
+        {
+          "text": "Họ lớn lấn át họ nhỏ; phụ nữ \"bất dự đình trung\", không được ghi tên trong sổ đinh của làng.",
+          "startSec": 14.61,
+          "endSec": 22.852
+        },
+        {
+          "text": "Nghiệt ngã nhất là thân phận \"dân ngụ cư\" — bị xếp như cư dân hạng hai trong cộng đồng.",
+          "startSec": 23.132,
+          "endSec": 30.358
+        },
+        {
+          "text": "Hương ước Đông Ngạc (đầu TK XX): dân ngụ cư đóng khao vọng gấp đôi và phải qua 8 đời mới được nhập chính tịch.",
+          "startSec": 30.638,
+          "endSec": 41.423
+        },
+        {
+          "text": "Vậy phép vua có thực sự luôn thua lệ làng? Câu trả lời nằm ở một lằn ranh đỏ cực kỳ rõ ràng.",
+          "startSec": 41.703,
+          "endSec": 48.527
+        },
+        {
+          "text": "Làng tự quản mạnh việc dân sự, nhưng với trọng án hình sự (án mạng, cướp, tội Thập ác), làng tuyệt đối không được tự xử.",
+          "startSec": 48.808,
+          "endSec": 63.119
+        },
+        {
+          "text": "Điều 79 Hương ước Mộ Trạch ghi rõ: gặp án hình sự, hương hội phải lập biên bản và trình quan trên xử lý ngay.",
+          "startSec": 63.399,
+          "endSec": 74.526
+        },
+        {
+          "text": "Phép vua chưa từng nhường bước ở những trụ cột sinh tử của nhà nước.",
+          "startSec": 74.806,
+          "endSec": 77.879
+        }
+      ]
+    },
+    {
+      "id": "scene8",
+      "title": "Kết cục và Góc nhìn đọng lại",
+      "audioFile": "audio/ep-001-phep-vua-thua-le-lang/scene8.wav",
+      "audioDurationSec": 40.071,
+      "leadInSec": 0.6,
+      "tailPadSec": 2.2,
+      "totalDurationSec": 42.871,
+      "subtitles": [
+        {
+          "text": "Nhìn lại hơn 5 thế kỷ lịch sử, \"Phép vua thua lệ làng\" thực chất vừa đúng, lại vừa không hoàn toàn đúng.",
+          "startSec": 0.6,
+          "endSec": 5.728
+        },
+        {
+          "text": "Khi bộ máy quan lại dừng ở cấp huyện, để làng tự quản qua hương ước là giải pháp quản trị hiệu quả và ít tốn kém nhất.",
+          "startSec": 6.048,
+          "endSec": 19.485
+        },
+        {
+          "text": "Làng xã vừa là pháo đài giữ gìn bản sắc Việt, vừa để lại nếp nghĩ trọng tình hơn trọng lý mà xã hội hiện đại cần dung hòa.",
+          "startSec": 19.805,
+          "endSec": 33.589
+        },
+        {
+          "text": "Bạn thấy dấu vết nào của \"lệ làng xưa\" vẫn còn hiện diện quanh mình hôm nay? Hãy chia sẻ ở phần bình luận nhé!",
+          "startSec": 33.909,
+          "endSec": 40.671
+        }
+      ]
+    }
+  ]
+}

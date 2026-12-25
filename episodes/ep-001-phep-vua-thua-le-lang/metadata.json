@@ -1,0 +1,42 @@
+{
+  "episode_id": "ep-001-phep-vua-thua-le-lang",
+  "type": "ep",
+  "title": "\"Phép Vua Thua Lệ Làng\" Có Thật Không? Cuộc Giằng Co Quyền Lực Giữa Triều Đình Và Làng Xã Xưa",
+  "description": "Người Việt từ lâu vẫn truyền tai nhau câu nói \"Phép vua thua lệ làng\". Nhưng liệu quyền uy của Hoàng đế và triều đình phong kiến có thực sự phải nhường bước sau lũy tre xanh?\n\nTrong tập này, Thời Gian Vô Tận mổ xẻ cơ chế quản lý kép kéo dài hơn 500 năm giữa bộ máy hành chính nhà nước và hệ thống hương ước tự quản của làng xã Việt Nam: từ bước ngoặt Điều 260 Hồng Đức thiện chính thư (1464) thời Lê Thánh Tông, nghịch lý cải cách Lý trưởng năm 1828 thời Minh Mạng, cuộc đấu trí Sổ đinh – Địa bạ với hơn 10.106 tập tư liệu lưu trữ, cho tới mặt trái của \"dân chủ theo đẳng cấp\" và ranh giới nơi phép vua tuyệt đối không hề thua.\n\nNội dung chính trong video:\n00:00 Cánh cổng làng nơi dấu ấn triều đình khựng lại\n00:30 Nguồn gốc Cơ chế quản lý kép (từ Phùng Nguyên đến họ Khúc)\n01:28 Bên trong \"nhà nước thu nhỏ\": Hương ước cổ thành văn\n02:54 Bước ngoặt Lê Thánh Tông (1464–1490)\n04:15 Khủng hoảng thế kỷ XVIII và nghịch lý Lý trưởng thời Minh Mạng (1828)\n05:28 Cuộc đấu trí Sổ Đinh và Địa Bạ (10.106 tập tư liệu)\n07:00 Mặt trái lệ làng và lằn ranh đỏ của phép vua\n08:18 Kết cục và góc nhìn đọng lại\n\nNguồn tư liệu tham khảo chính:\n- GS.TS Nguyễn Quang Ngọc (Khoa Lịch sử, ĐH Khoa học – ĐHTN): Quan hệ Nhà nước – Làng xã\n- Tạp chí Tòa án nhân dân điện tử (TAND tối cao): Hương ước xưa nhìn từ góc độ Quyền con người\n- Viện Nghiên cứu Hán Nôm (Viện Hàn lâm KHXH Việt Nam): Tư liệu Hương ước cổ & làng Giáp Nhất\n- Bảo tàng Lịch sử Quốc gia & Trung tâm Lưu trữ Quốc gia I: Địa bạ triều Nguyễn\n- Tạp chí Quản lý nhà nước (Học viện Hành chính Quốc gia): Cơ chế quản lý kép ở làng xã thời nhà Nguyễn\n\n#ThoiGianVoTan #PhepVuaThuaLeLang #LichSuVietNam #HuongUocCo #LangXaVietNam #QuanTruongXua",
+  "tags": [
+    "Thời Gian Vô Tận",
+    "Phép vua thua lệ làng",
+    "Lịch sử Việt Nam",
+    "Hương ước cổ",
+    "Làng xã Việt Nam",
+    "Quan trường xưa",
+    "Lê Thánh Tông",
+    "Vua Minh Mạng",
+    "Địa bạ triều Nguyễn",
+    "Quốc triều hình luật",
+    "Kiến thức lịch sử",
+    "Hoạt hình 2D"
+  ],
+  "aspect_ratio": "16:9",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 541.07,
+  "duration_formatted": "09:01",
+  "total_frames": 16232,
+  "voice": "Hải Đăng",
+  "subtitles_burned_in": false,
+  "output_file": "output/ep-001-phep-vua-thua-le-lang.mp4",
+  "thumbnail_file": "output/thumbnail.jpg",
+  "accent_palette": {
+    "theme": "Luminous Daylight Vietnamese Silk & Giấy Dó",
+    "background": "#FAF3E3",
+    "surface": "#FFFBF2",
+    "ink": "#231811",
+    "imperial": "#C23426",
+    "village": "#2E6B4B",
+    "gold": "#C58318"
+  },
+  "created_at": "2026-12-25T12:50:45Z",
+  "rendered_at": "2026-12-25T15:26:07Z"
+}
