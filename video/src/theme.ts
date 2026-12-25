@@ -1,0 +1,16 @@
+export const THEME = {
+  bgDark: "#0E0B08",
+  bgMid: "#1B140D",
+  bgWarm: "#2A1E13",
+  parchment: "#F2E4C8",
+  parchmentMuted: "#D9C39E",
+  gold: "#E0AE4F",
+  goldBright: "#F7DA8C",
+  bronze: "#9C6E2E",
+  bronzeDark: "#5A3D17",
+  crimson: "#C44536",
+  textLight: "#FAF3E3",
+  textMuted: "#C8B89A",
+  fontDisplay: "'Playfair Display', Georgia, serif",
+  fontBody: "'Be Vietnam Pro', system-ui, sans-serif",
+} as const;

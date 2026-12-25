@@ -1,0 +1,25 @@
+{
+  "name": "thoigianvotan-video",
+  "version": "1.0.0",
+  "description": "Remotion 2D animation studio for Thời Gian Vô Tận YouTube channel",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio",
+    "render:demo": "remotion render DemoVideo ../outputs/demo_thoigianvotan.mp4",
+    "build": "remotion bundle"
+  },
+  "dependencies": {
+    "@fontsource/be-vietnam-pro": "^5.2.5",
+    "@fontsource/playfair-display": "^5.2.5",
+    "@remotion/cli": "^4.0.0",
+    "@remotion/paths": "^4.0.0",
+    "@remotion/transitions": "^4.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "typescript": "^5.8.0"
+  }
+}

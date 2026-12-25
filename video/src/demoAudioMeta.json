@@ -1,0 +1,36 @@
+{
+  "voice": "Hải Đăng",
+  "sampleRate": 48000,
+  "scenes": [
+    {
+      "id": "scene1",
+      "title": "Thời Gian Vô Tận",
+      "text": "Chào mừng bạn đến với Thời Gian Vô Tận.",
+      "audioFile": "audio/scene1.wav",
+      "audioDurationSec": 1.76,
+      "leadInSec": 0.8,
+      "tailPadSec": 0.9,
+      "totalDurationSec": 3.46
+    },
+    {
+      "id": "scene2",
+      "title": "Con Đường Tơ Lụa",
+      "text": "Hơn hai nghìn năm trước, những đoàn thương nhân đã vượt qua sa mạc mênh mông, mở ra Con Đường Tơ Lụa huyền thoại nối liền hai nền văn minh Đông và Tây.",
+      "audioFile": "audio/scene2.wav",
+      "audioDurationSec": 6.72,
+      "leadInSec": 0.4,
+      "tailPadSec": 0.7,
+      "totalDurationSec": 7.82
+    },
+    {
+      "id": "scene3",
+      "title": "Lật Mở Ký Ức Nhân Loại",
+      "text": "Mỗi dấu chân lịch sử đều ẩn chứa những câu chuyện kỳ lạ có thật. Hãy cùng chúng tôi khám phá dòng chảy bất tận của thời gian.",
+      "audioFile": "audio/scene3.wav",
+      "audioDurationSec": 6.0,
+      "leadInSec": 0.4,
+      "tailPadSec": 1.0,
+      "totalDurationSec": 7.4
+    }
+  ]
+}

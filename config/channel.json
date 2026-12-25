@@ -1,0 +1,12 @@
+{
+  "channel_name": "Thời Gian Vô Tận",
+  "logo": "assets/logo.png",
+  "tts": {
+    "engine": "vieneu",
+    "mode": "v3turbo",
+    "voice": "Hải Đăng",
+    "sample_rate": 48000,
+    "silence_p": 0.15,
+    "max_chars": 256
+  }
+}
